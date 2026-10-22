@@ -1,6 +1,11 @@
 package org.example.campsitemanagementsystem;
 
-public class Guest {
+import java.io.Serializable;
+
+public class Guest implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
     private int identifier;
     private String name;
     private String dateOfBirth;
@@ -103,4 +108,6 @@ public class Guest {
     public String toString(){
         return "Identifier: "+identifier+", Name: "+name+", Date of Birth: "+dateOfBirth+", Email: "+email+", Phone Number "+phoneNumber+", Bookings: "+countBookings();
     }
+
+
 }

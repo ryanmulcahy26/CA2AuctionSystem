@@ -1,12 +1,18 @@
 package org.example.campsitemanagementsystem;
 
-public class Campsite {
+import java.io.Serializable;
+
+public class Campsite implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
     private String name;
     private String address;
     private int numStars;
     private String contactInfo;
     private int numAreas;
     private LinkedList<String> facilities;
+    private LinkedList<String> facilitiesLong;
     private LinkedList<CampingArea> campingAreas;
 
 
@@ -17,6 +23,7 @@ public class Campsite {
         this.contactInfo=contactInfo;
         campingAreas= new LinkedList<>();
         facilities= new LinkedList<>();
+        facilitiesLong = new LinkedList<>();
     }
 
     public String getName() {
@@ -74,6 +81,15 @@ public class Campsite {
     public void addFacilities(String facility){
         facilities.add(facility);
     }
+
+    public void addFaccilitiesLong(String facilityLong){
+        facilitiesLong.add(facilityLong);
+    }
+
+    public String listFacilitiesLong(){
+        return facilitiesLong.listElements();
+    }
+
 
     public String listFacilities(){
        return facilities.listElements();

@@ -1,6 +1,10 @@
 package org.example.campsitemanagementsystem;
 
-public class LinkedList<T> {
+import java.io.Serializable;
+
+public class LinkedList<T> implements Serializable {
+
+    private static final long serialVersionID = 1L;
 
     private Node<T> head;
     private int size;
@@ -71,6 +75,10 @@ public class LinkedList<T> {
             if(count==i){
                 return current.getData();
             }
+            else{
+                count++;
+                current=current.getNext();
+            }
         }
         return current.getData();
     }
@@ -103,6 +111,12 @@ public class LinkedList<T> {
         }
 
         return result;
+    }
+
+    public void reset(){
+        head=null;
+        head.setNext(null);
+        size =0;
     }
 
     //get size

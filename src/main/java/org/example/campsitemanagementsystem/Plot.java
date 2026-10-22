@@ -1,6 +1,11 @@
 package org.example.campsitemanagementsystem;
 
-public class Plot {
+import java.io.Serializable;
+
+public class Plot implements  Serializable{
+
+    private static final long serialVersionUID = 1L;
+
     private String identifier;
     private String type;
     private boolean hasPower;
@@ -94,6 +99,18 @@ public class Plot {
 
     public void getFacilityByIndex(int i){
         facilities.get(i);
+    }
+    public boolean hasFacilities(){
+        if(facilities.getSize()==0){
+            return false;
+        }
+        else{
+            return true;
+        }
+    }
+
+    public String listFacilities(){
+        return facilities.listObjectElements();
     }
 
     public String toString(){

@@ -1,6 +1,9 @@
 package org.example.campsitemanagementsystem;
+import java.io.Serializable;
+public class Booking implements Serializable {
 
-public class Booking {
+    private static final long serialVersionUID = 1L;
+
     private int identifier;
     private String startDate;
     private String endDate;
