@@ -1,6 +1,7 @@
 module org.example.campsitemanagementsystem {
     requires javafx.controls;
     requires javafx.fxml;
+    requires java.desktop;
 
 
     opens org.example.campsitemanagementsystem to javafx.fxml;

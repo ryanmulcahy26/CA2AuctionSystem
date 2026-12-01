@@ -83,6 +83,17 @@ public class LinkedList<T> implements Serializable {
         return current.getData();
     }
 
+    public void getAll(LinkedList<T> results) {
+        Node<T> current = head;
+
+        while (current != null) {
+            results.add(current.getData());
+            current = current.getNext();
+        }
+    }
+
+
+
     public String listElements(){
         String result = "";
         Node<T> current = head;
@@ -119,8 +130,7 @@ public class LinkedList<T> implements Serializable {
         size =0;
     }
 
-    //get size
-    //remove
+
 
 
 }
