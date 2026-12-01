@@ -1,9 +1,9 @@
-module org.example.campsitemanagementsystem {
+module org.example.auctionsystem {
     requires javafx.controls;
     requires javafx.fxml;
     requires java.desktop;
 
 
-    opens org.example.campsitemanagementsystem to javafx.fxml;
-    exports org.example.campsitemanagementsystem;
+    opens org.example.auctionsystem to javafx.fxml;
+    exports org.example.auctionsystem;
 }

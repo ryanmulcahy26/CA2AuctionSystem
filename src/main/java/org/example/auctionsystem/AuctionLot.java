@@ -1,7 +1,6 @@
-package org.example.campsitemanagementsystem;
+package org.example.auctionsystem;
 
 import java.io.Serializable;
-import java.util.HashSet;
 
 public class AuctionLot implements Serializable {
 

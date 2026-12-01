@@ -1,4 +1,4 @@
-package org.example.campsitemanagementsystem;
+package org.example.auctionsystem;
 
 import javafx.fxml.FXMLLoader;
 import javafx.application.Application;
@@ -7,12 +7,10 @@ import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.Spinner;
 import javafx.scene.control.TextArea;
-import javafx.scene.layout.Border;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import javafx.scene.Scene;
-import javafx.stage.Screen;
 import javafx.stage.Stage;
 
 import java.io.IOException;

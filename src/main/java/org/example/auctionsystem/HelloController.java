@@ -1,5 +1,5 @@
 
-package org.example.campsitemanagementsystem;
+package org.example.auctionsystem;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.*;

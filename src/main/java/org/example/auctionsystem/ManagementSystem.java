@@ -1,6 +1,4 @@
-package org.example.campsitemanagementsystem;
-
-import java.io.*;
+package org.example.auctionsystem;
 
 
 public class ManagementSystem {

@@ -1,4 +1,4 @@
-package org.example.campsitemanagementsystem;
+package org.example.auctionsystem;
 
 public class RapidHashSC<T> {
 
