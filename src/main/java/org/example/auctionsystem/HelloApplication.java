@@ -27,7 +27,7 @@ public class HelloApplication extends Application {
     public void start(Stage stage) throws IOException {
 
         FXMLLoader loader = new FXMLLoader(
-                HelloApplication.class.getResource("/Campsite2.fxml")
+                HelloApplication.class.getResource("/AuctionSystem.fxml")
         );
 
         Scene scene = new Scene(loader.load(), 1000, 700);

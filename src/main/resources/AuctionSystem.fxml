@@ -4,6 +4,8 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.ScrollPane?>
 <?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
@@ -66,7 +68,7 @@
                   <Button mnemonicParsing="false" text="Login" />
                </children>
             </VBox>
-            <VBox fx:id="createBidderScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0">
+            <VBox fx:id="createBidderScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
                <children>
                   <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
                      <children>
@@ -90,30 +92,204 @@
                   <Label text="Error Label" />
                </children>
             </VBox>
+            <VBox fx:id="createBidScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="Create Bid" />
+                     </children>
+                  </HBox>
+                  <Label text="Select Bid ID:" />
+                  <Spinner />
+                  <Label text="Date Placed:" />
+                  <TextField />
+                  <Label text="Bid Amount:" />
+                  <TextField />
+                  <Label text="Auction Lot:" />
+                  <TextField />
+                  <Button mnemonicParsing="false" text="Make Bid" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="removeBidAdminScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="Remove Bid" />
+                     </children>
+                  </HBox>
+                  <Label text="Select Bid ID:" />
+                  <Spinner />
+                  <Button mnemonicParsing="false" text="Remove Bid" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="viewAuctionLotsScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="View Auction Lots" />
+                     </children>
+                  </HBox>
+                  <TableView prefHeight="200.0" prefWidth="200.0">
+                    <columns>
+                      <TableColumn prefWidth="75.0" text="C1" />
+                      <TableColumn prefWidth="75.0" text="C2" />
+                    </columns>
+                  </TableView>
+                  <Button mnemonicParsing="false" text="Home" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="viewBiddingHistoryAdminScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="View Bidding History" />
+                     </children>
+                  </HBox>
+                  <TableView prefHeight="200.0" prefWidth="200.0">
+                     <columns>
+                        <TableColumn prefWidth="75.0" text="C1" />
+                        <TableColumn prefWidth="75.0" text="C2" />
+                     </columns>
+                  </TableView>
+                  <Button mnemonicParsing="false" text="Home" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="viewCurrentAuctionsScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="View Current Auctions" />
+                     </children>
+                  </HBox>
+                  <TableView prefHeight="200.0" prefWidth="200.0">
+                     <columns>
+                        <TableColumn prefWidth="75.0" text="C1" />
+                        <TableColumn prefWidth="75.0" text="C2" />
+                     </columns>
+                  </TableView>
+                  <Button mnemonicParsing="false" text="Home" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="viewUsersScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="View Users" />
+                     </children>
+                  </HBox>
+                  <TableView prefHeight="200.0" prefWidth="200.0">
+                     <columns>
+                        <TableColumn prefWidth="75.0" text="C1" />
+                        <TableColumn prefWidth="75.0" text="C2" />
+                     </columns>
+                  </TableView>
+                  <Button mnemonicParsing="false" text="Home" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="userInfoScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="My Info" />
+                     </children>
+                  </HBox>
+                  <TableView prefHeight="200.0" prefWidth="200.0">
+                     <columns>
+                        <TableColumn prefWidth="75.0" text="C1" />
+                        <TableColumn prefWidth="75.0" text="C2" />
+                     </columns>
+                  </TableView>
+                  <Button mnemonicParsing="false" text="Home" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="viewBiddingHistoryUserScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="View Bidding History" />
+                     </children>
+                  </HBox>
+                  <TableView prefHeight="200.0" prefWidth="200.0">
+                     <columns>
+                        <TableColumn prefWidth="75.0" text="C1" />
+                        <TableColumn prefWidth="75.0" text="C2" />
+                     </columns>
+                  </TableView>
+                  <Button mnemonicParsing="false" text="Home" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="removeBidUserScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="Remove Bid" />
+                     </children>
+                  </HBox>
+                  <Label text="Select Bid ID:" />
+                  <Spinner />
+                  <Button mnemonicParsing="false" text="Remove Bid" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="makeListingScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="Create Listing" />
+                     </children>
+                  </HBox>
+                  <Label text="Select Listing ID:" />
+                  <Spinner />
+                  <Label text="Enter Lot Name:" />
+                  <TextField />
+                  <Label text="Enter Lot Address:" />
+                  <TextField />
+                  <Label text="Auction Lot:" />
+                  <TextField />
+                  <Label text="Year of Origin:" />
+                  <TextField />
+                  <Label text="Enter Lot Type:" />
+                  <TextField />
+                  <Label text="Enter Lot Size:" />
+                  <TextField />
+                  <Label text="Enter Asking Price:" />
+                  <TextField />
+                  <Button mnemonicParsing="false" text="Create Listing" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
          </children>
       </StackPane>
    </center>
    <left>
       <StackPane prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
          <children>
-            <ScrollPane fx:id="mainMenuOptions" hbarPolicy="NEVER" prefHeight="200.0" prefWidth="200.0" visible="false">
+            <ScrollPane fx:id="mainMenuOptions" hbarPolicy="NEVER" prefHeight="200.0" prefWidth="200.0">
                <content>
                   <VBox id="menuOptions" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="299.0" prefWidth="200.0" spacing="5.0">
                      <children>
                         <Button mnemonicParsing="false" text="Search" />
                         <Button mnemonicParsing="false" onAction="#showAddCampsite" text="View Auction Lots" />
                         <Button fx:id="AddGuest" mnemonicParsing="false" onAction="#showAddGuest" text="View Bidding History" />
-                        <Button mnemonicParsing="false" text="View My Info" />
+                        <Button mnemonicParsing="false" onAction="#viewInfoButton" text="View My Info" />
                         <Button mnemonicParsing="false" text="Make Bid" />
                         <Button mnemonicParsing="false" text="Remove Bid" />
-                        <Button mnemonicParsing="false" text="Make A Listing" />
+                        <Button mnemonicParsing="false" onAction="#showMakeListing" text="Make A Listing" />
                         <Button mnemonicParsing="false" text="My Listings" />
                         <Button mnemonicParsing="false" text="Logout" />
                      </children>
                   </VBox>
                </content>
             </ScrollPane>
-            <ScrollPane fx:id="campsiteOptions" hbarPolicy="NEVER" layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="200.0">
+            <ScrollPane fx:id="adminOptions" hbarPolicy="NEVER" layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="200.0" visible="false">
                <content>
                   <VBox id="menuOptions" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="299.0" prefWidth="200.0" spacing="5.0">
                      <children>
