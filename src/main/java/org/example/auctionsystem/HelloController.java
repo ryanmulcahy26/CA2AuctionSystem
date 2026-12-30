@@ -18,13 +18,13 @@ public class HelloController {
 
     @FXML
     private VBox bidderLoginScreen;
-
+    @FXML
+    private VBox viewMyListings;
     @FXML
     private VBox adminLoginScreen;
 
     @FXML
     private VBox createBidderScreen;
-
     @FXML
     private VBox createBidScreen;
 
@@ -76,7 +76,7 @@ public class HelloController {
     }
 
     private void addScreens() {
-
+        screens.add(viewMyListings);
         screens.add(mainMenuScreen);
         screens.add(bidderLoginScreen);
         screens.add(adminLoginScreen);
@@ -163,6 +163,10 @@ public class HelloController {
     @FXML
     private void showViewAuctionLots() {
         showScreen(viewAuctionLotsScreen);
+    }
+    @FXML
+    private void showMyListings(){
+        showScreen(viewMyListings);
     }
 
     @FXML

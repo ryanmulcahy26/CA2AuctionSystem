@@ -23,7 +23,7 @@
                </font>
             </Label>
             <Button fx:id="homeButton" mnemonicParsing="false" onAction="#ShowMainMenuScreen" text="Home" />
-            <Button mnemonicParsing="false" text="Admin Login" />
+            <Button mnemonicParsing="false" onAction="#showCreateBidder" text="Create Account" />
          </children>
       </HBox>
    </top>
@@ -239,7 +239,7 @@
                   <Label text="Error Label" />
                </children>
             </VBox>
-            <VBox fx:id="makeListingScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0">
+            <VBox fx:id="makeListingScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
                <children>
                   <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
                      <children>
@@ -266,6 +266,23 @@
                   <Label text="Error Label" />
                </children>
             </VBox>
+            <VBox fx:id="viewMyListings" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="400.0">
+                     <children>
+                        <Label text="My Listings" />
+                     </children>
+                  </HBox>
+                  <TableView prefHeight="200.0" prefWidth="200.0">
+                     <columns>
+                        <TableColumn prefWidth="75.0" text="C1" />
+                        <TableColumn prefWidth="75.0" text="C2" />
+                     </columns>
+                  </TableView>
+                  <Button mnemonicParsing="false" text="Home" />
+                  <Label text="Error Label" />
+               </children>
+            </VBox>
          </children>
       </StackPane>
    </center>
@@ -280,10 +297,10 @@
                         <Button mnemonicParsing="false" onAction="#showAddCampsite" text="View Auction Lots" />
                         <Button fx:id="AddGuest" mnemonicParsing="false" onAction="#showAddGuest" text="View Bidding History" />
                         <Button mnemonicParsing="false" onAction="#viewInfoButton" text="View My Info" />
-                        <Button mnemonicParsing="false" text="Make Bid" />
+                        <Button mnemonicParsing="false" onAction="#showCreateBid" text="Make Bid" />
                         <Button mnemonicParsing="false" onAction="#showRemoveBidUser" text="Remove Bid" />
                         <Button mnemonicParsing="false" onAction="#showMakeListing" text="Make A Listing" />
-                        <Button mnemonicParsing="false" text="My Listings" />
+                        <Button mnemonicParsing="false" onAction="#showMyListings" text="My Listings" />
                         <Button mnemonicParsing="false" text="Logout" />
                      </children>
                   </VBox>
