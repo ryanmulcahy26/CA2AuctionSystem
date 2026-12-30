@@ -281,7 +281,7 @@
                         <Button fx:id="AddGuest" mnemonicParsing="false" onAction="#showAddGuest" text="View Bidding History" />
                         <Button mnemonicParsing="false" onAction="#viewInfoButton" text="View My Info" />
                         <Button mnemonicParsing="false" text="Make Bid" />
-                        <Button mnemonicParsing="false" text="Remove Bid" />
+                        <Button mnemonicParsing="false" onAction="#showRemoveBidUser" text="Remove Bid" />
                         <Button mnemonicParsing="false" onAction="#showMakeListing" text="Make A Listing" />
                         <Button mnemonicParsing="false" text="My Listings" />
                         <Button mnemonicParsing="false" text="Logout" />
