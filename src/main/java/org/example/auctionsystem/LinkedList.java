@@ -14,6 +14,14 @@ public class LinkedList<T> implements Serializable {
         size=0;
     }
 
+    public Node<T> getHead(){
+        return head;
+    }
+
+    public void setHead(Node<T> head) {
+        this.head = head;
+    }
+
     public int getSize(){
         size =0;
         Node<T> current = head;

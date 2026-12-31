@@ -2,7 +2,7 @@ package org.example.auctionsystem;
 
 import java.io.Serializable;
 
-public class Bidder implements Serializable {
+public class Bidder implements Serializable, HasId {
 
     private static final long serialVersionUID = 1L;
 

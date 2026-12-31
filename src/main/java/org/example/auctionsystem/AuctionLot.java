@@ -2,7 +2,7 @@ package org.example.auctionsystem;
 
 import java.io.Serializable;
 
-public class AuctionLot implements Serializable {
+public class AuctionLot implements Serializable, HasId{
 
     private static final long serialVersionUID = 1L;
 
@@ -11,10 +11,11 @@ public class AuctionLot implements Serializable {
     private String address;
     private Integer yearOfOrigin;
     private String type;
+    private String description;
     private Double size;
     //image
     private Double askingPrice;
-    private static RapidHashSC<Bid> bids;
+    private RapidHashSC<Bid> bids;
     private String dateOfListing;
     private boolean isSold;
     private String dateOfSale;
@@ -59,6 +60,10 @@ public class AuctionLot implements Serializable {
     public void setAddress(String address) {
         this.address = address;
     }
+
+    public String getDescription() { return description; }
+
+    public void setDescription(String description) { this.description = description; }
 
     public Integer getYearOfOrigin() {
         return yearOfOrigin;

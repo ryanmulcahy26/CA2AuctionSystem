@@ -12,6 +12,7 @@
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
+<?import javafx.scene.control.ComboBox?>
 
 <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.auctionsystem.HelloController">
    <top>
@@ -53,6 +54,43 @@
                   <Button mnemonicParsing="false" text="Login" />
                   <Button mnemonicParsing="false" text="Create Bidder Account" />
                   <Label text="Error Label" />
+               </children>
+            </VBox>
+            <VBox fx:id="searchLotsScreen" spacing="5.0" visible="false">
+               <children>
+                  <Label text="Search Auction Lots" />
+                  <TextField fx:id="searchNameField" promptText="Name" />
+                  <TextField fx:id="searchTypeField" promptText="Type" />
+                  <TextField fx:id="searchYearField" promptText="Year" />
+                  <TextField fx:id="searchDescField" promptText="Description keyword" />
+                  <ComboBox fx:id="lotSortBox" />
+                  <Button onAction="#searchLots" text="Search" />
+                  <Label fx:id="searchLotsError" />
+                  <TableView fx:id="lotResultsTable" prefHeight="200.0">
+                     <columns>
+                        <TableColumn fx:id="lotNameCol" prefWidth="200.0" text="Name" />
+                        <TableColumn fx:id="lotTypeCol" prefWidth="150.0" text="Type" />
+                        <TableColumn fx:id="lotYearCol" prefWidth="100.0" text="Year" />
+                        <TableColumn fx:id="lotPriceCol" prefWidth="120.0" text="Asking Price" />
+                     </columns>
+                  </TableView>
+                  <Label fx:id="lotDetailsLabel" />
+               </children>
+            </VBox>
+            <VBox fx:id="searchBiddersScreen" spacing="5.0" visible="false">
+               <children>
+                  <Label text="Search Bidders" />
+                  <TextField fx:id="bidderNameField" promptText="Name" />
+                  <TextField fx:id="bidderAddressField" promptText="Address" />
+                  <ComboBox fx:id="bidderSortBox" />
+                  <Button onAction="#searchBidders" text="Search" />
+                  <TableView fx:id="bidderResultsTable" prefHeight="200.0">
+                     <columns>
+                        <TableColumn fx:id="bidderNameCol" prefWidth="200.0" text="Name" />
+                        <TableColumn fx:id="bidderAddressCol" prefWidth="200.0" text="Address" />
+                     </columns>
+                  </TableView>
+                  <Label fx:id="bidderDetailsLabel" />
                </children>
             </VBox>
             <VBox fx:id="adminLoginScreen" layoutX="10.0" layoutY="10.0" prefHeight="352.0" prefWidth="400.0" visible="false">
@@ -293,7 +331,8 @@
                <content>
                   <VBox id="menuOptions" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="299.0" prefWidth="200.0" spacing="5.0">
                      <children>
-                        <Button mnemonicParsing="false" text="Search" />
+                        <Button onAction="#showSearchLots" text="Search Lots" />
+                        <Button onAction="#showSearchBidders" text="Search Bidders" />
                         <Button mnemonicParsing="false" onAction="#showAddCampsite" text="View Auction Lots" />
                         <Button fx:id="AddGuest" mnemonicParsing="false" onAction="#showAddGuest" text="View Bidding History" />
                         <Button mnemonicParsing="false" onAction="#viewInfoButton" text="View My Info" />
@@ -310,7 +349,8 @@
                <content>
                   <VBox id="menuOptions" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="299.0" prefWidth="200.0" spacing="5.0">
                      <children>
-                        <Button mnemonicParsing="false" text="Search" />
+                        <Button onAction="#showSearchLots" text="Search Lots" />
+                        <Button onAction="#showSearchBidders" text="Search Bidders" />
                         <Button mnemonicParsing="false" onAction="#showAddCampingArea" text="View Auction Lots" />
                         <Button fx:id="showAddPlot" mnemonicParsing="false" onAction="#showAddPlot" text="View Bidding Historys" />
                         <Button mnemonicParsing="false" onAction="#showViewCampsites" text="View Users" />

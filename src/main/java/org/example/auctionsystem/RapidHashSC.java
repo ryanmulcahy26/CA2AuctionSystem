@@ -1,6 +1,6 @@
 package org.example.auctionsystem;
 
-public class RapidHashSC<T> {
+public class RapidHashSC<T extends HasId> {
 
 	LinkedList<T>[] hashTable;
 
@@ -16,7 +16,14 @@ public class RapidHashSC<T> {
 	}
 
 	public T get(int key){
-		return hashTable[hash(key)].get(key);
+		Node<T> current = hashTable[hash(key)].getHead();
+		while (current != null){
+			if (current.getData().getIdentifier() == key){
+				return current.getData();
+			}
+			current = current.getNext();
+		}
+		return null;
 	}
 
 	public Integer getSize(){
@@ -33,15 +40,9 @@ public class RapidHashSC<T> {
 
 	public void remove(int key){
 		T item = get(key);
-		hashTable[hash(key)].remove(item);
-	}
-
-	public void add(T item){
-		int index = hash(item.hashCode());
-
-		hashTable[index].add(item);
-
-		System.out.println("Adding " + item + " to chain " + index);
+		if (item != null){
+			hashTable[hash(key)].remove(item);
+		}
 	}
 
 	public void displayHashTable(){
@@ -54,22 +55,6 @@ public class RapidHashSC<T> {
 				System.out.println(hashTable[i].get(j));
 			}
 		}
-	}
-
-	public static void main(String[] args){
-		RapidHashSC<String> x = new RapidHashSC<>(10);
-
-		String item;
-
-		do{
-			item = ScannerInput.readNextLine("Enter string: ");
-
-			if(!item.equals(""))
-				x.add(item);
-
-		}while(!item.equals(""));
-
-		x.displayHashTable();
 	}
 
 	public LinkedList<T> getAll() {
